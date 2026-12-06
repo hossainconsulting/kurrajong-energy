@@ -43,6 +43,8 @@ verification records for the work actually completed.
 
 ## Progress
 
+Baseline inspection observations are recorded in the [7 December evidence](evidence/2026-12-07/setup-baseline/README.md). No configuration changes or functional tests were performed. The ten-sprint implementation remains planned work.
+
 Build log lives in `deliverables/build-log.md` — every change with its date,
 reason, and the requirement it traces to.
 
@@ -54,11 +56,8 @@ reason, and the requirement it traces to.
       `DefaultLocaleSidKey: en_AU`
 - [x] Field Service entitlements confirmed present: Standard (10), Dispatcher (2),
       Mobile (2), Scheduling (2). Agentforce and Service User licences also active
-- [ ] **Currency locale still USD.** Setup → Company Information → Edit →
-      **Currency Locale** → English (Australia) AUD. Not settable through the API
-      in a single-currency org
-- [ ] Stock Salesforce sample data still present (13 Accounts). Purge before
-      seeding — see [SunRise sample-data purge script](https://github.com/hossainconsulting/salesforce-sunrise-solar/blob/main/seed/00-purge-sample-data.apex)
+- [x] **Currency locale observed as AUD, 7 December 2026.** Supplied Company Information shows English (Australia) - AUD, superseding the historical USD finding. The prior change date and actor are unknown. See the [dated baseline evidence](evidence/2026-12-07/setup-baseline/README.md).
+- [ ] Historical August finding: 13 Salesforce sample Accounts. Current count and any purge are unverified. Assess current data and obtain scoped deletion approval before any purge. The [historical purge pattern](https://github.com/hossainconsulting/salesforce-sunrise-solar/blob/main/seed/00-purge-sample-data.apex) is a reference, not an executed Kurrajong action.
 
 ---
 
