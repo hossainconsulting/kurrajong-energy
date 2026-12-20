@@ -57,7 +57,7 @@ reason, and the requirement it traces to.
 - [x] Field Service entitlements confirmed present: Standard (10), Dispatcher (2),
       Mobile (2), Scheduling (2). Agentforce and Service User licences also active
 - [x] **Currency locale observed as AUD, 7 December 2026.** Supplied Company Information shows English (Australia) - AUD, superseding the historical USD finding. The prior change date and actor are unknown. See the [dated baseline evidence](evidence/2026-12-07/setup-baseline/README.md).
-- [ ] Historical August finding: 13 Salesforce sample Accounts. Current count and any purge are unverified. Assess current data and obtain scoped deletion approval before any purge. The [historical purge pattern](https://github.com/hossainconsulting/salesforce-sunrise-solar/blob/main/seed/00-purge-sample-data.apex) is a reference, not an executed Kurrajong action.
+- [x] Historical August finding: 13 Salesforce sample Accounts. Rechecked 20 December 2026: 0 Accounts, so no purge is needed. See the [20 December evidence](evidence/2026-12-20/sample-data-check/README.md).
 
 ---
 
